@@ -2,20 +2,19 @@
 
 > Full-Stack Web Application with Flask, GraphQL, and React
 
----
+
 
 ## Author
 
 **Mulaijm Ali** – Full-Stack Software Engineer  
-Email: _[mulajimaliofficial@gmail.com]_  
+Email: _mulajimaliofficial@gmail.com_  
 
 ---
 
----
 ## Copyright
-© 2025 Mulaijm Ali. All rights reserved.
-Author: Mulaijm Ali
----
+    © 2025 Mulaijm Ali. All rights reserved.
+    Author: Mulaijm Ali
+
 
 ## Introduction
 

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>GraphiQL</title>
+    <!-- GraphiQL CSS -->
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/graphiql@1.4.7/graphiql.min.css"
+    />
+    <style>
+      body {
+        margin: 0;
+        height: 100vh;
+        overflow: hidden;
+      }
+      #graphiql {
+        height: 100vh;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="graphiql"></div>
+
+    <!-- React 16 -->
+    <script src="https://unpkg.com/react@16/umd/react.production.min.js"></script>
+    <script src="https://unpkg.com/react-dom@16/umd/react-dom.production.min.js"></script>
+
+    <!-- GraphiQL -->
+    <script src="https://unpkg.com/graphiql@1.4.7/graphiql.min.js"></script>
+
+    <script>
+      // Fixed fetcher: no double-reading of body
+      function graphQLFetcher(graphQLParams) {
+        return fetch("/graphql", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(graphQLParams),
+        }).then((response) =>
+          response.json().catch(() => ({}))
+        );
+      }
+
+      // Render GraphiQL
+      ReactDOM.render(
+        React.createElement(GraphiQL, { fetcher: graphQLFetcher }),
+        document.getElementById("graphiql")
+      );
+    </script>
+  </body>
+</html>

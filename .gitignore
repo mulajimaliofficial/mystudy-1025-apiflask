@@ -9,7 +9,6 @@ venv/
 env/
 
 # IDE / editor files
-.vscode/
 .idea/
 *.sublime-project
 *.sublime-workspace

@@ -36,3 +36,11 @@ Key features include:
 
 ---
 
+### to test the query
+    query Hello($name: String!){
+        hello(name: $name)
+    }
+
+    {
+        "name": "Ali"
+    }
